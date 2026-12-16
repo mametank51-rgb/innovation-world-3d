@@ -1,0 +1,76 @@
+# 参照日 2026-12-16
+
+- Computer History Museum • [Timeline of Computer History • 1950](https://www.computerhistory.org/timeline/1950/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1951](https://www.computerhistory.org/timeline/1951/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1952](https://www.computerhistory.org/timeline/1952/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1953](https://www.computerhistory.org/timeline/1953/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1955](https://www.computerhistory.org/timeline/1955/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1956](https://www.computerhistory.org/timeline/1956/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1957](https://www.computerhistory.org/timeline/1957/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1958](https://www.computerhistory.org/timeline/1958/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1959](https://www.computerhistory.org/timeline/1959/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1960](https://www.computerhistory.org/timeline/1960/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1961](https://www.computerhistory.org/timeline/1961/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1962](https://www.computerhistory.org/timeline/1962/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1963](https://www.computerhistory.org/timeline/1963/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1964](https://www.computerhistory.org/timeline/1964/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1965](https://www.computerhistory.org/timeline/1965/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1966](https://www.computerhistory.org/timeline/1966/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1967](https://www.computerhistory.org/timeline/1967/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1968](https://www.computerhistory.org/timeline/1968/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1969](https://www.computerhistory.org/timeline/1969/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1970](https://www.computerhistory.org/timeline/1970/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1971](https://www.computerhistory.org/timeline/1971/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1972](https://www.computerhistory.org/timeline/1972/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1973](https://www.computerhistory.org/timeline/1973/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1974](https://www.computerhistory.org/timeline/1974/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1975](https://www.computerhistory.org/timeline/1975/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1976](https://www.computerhistory.org/timeline/1976/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1977](https://www.computerhistory.org/timeline/1977/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1978](https://www.computerhistory.org/timeline/1978/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1979](https://www.computerhistory.org/timeline/1979/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1980](https://www.computerhistory.org/timeline/1980/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1981](https://www.computerhistory.org/timeline/1981/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1982](https://www.computerhistory.org/timeline/1982/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1983](https://www.computerhistory.org/timeline/1983/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1984](https://www.computerhistory.org/timeline/1984/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1985](https://www.computerhistory.org/timeline/1985/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1986](https://www.computerhistory.org/timeline/1986/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1987](https://www.computerhistory.org/timeline/1987/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1988](https://www.computerhistory.org/timeline/1988/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1990](https://www.computerhistory.org/timeline/1990/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1991](https://www.computerhistory.org/timeline/1991/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1992](https://www.computerhistory.org/timeline/1992/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1993](https://www.computerhistory.org/timeline/1993/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1994](https://www.computerhistory.org/timeline/1994/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1995](https://www.computerhistory.org/timeline/1995/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1997](https://www.computerhistory.org/timeline/1997/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1998](https://www.computerhistory.org/timeline/1998/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 1999](https://www.computerhistory.org/timeline/1999/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2000](https://www.computerhistory.org/timeline/2000/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2001](https://www.computerhistory.org/timeline/2001/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2002](https://www.computerhistory.org/timeline/2002/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2003](https://www.computerhistory.org/timeline/2003/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2004](https://www.computerhistory.org/timeline/2004/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2005](https://www.computerhistory.org/timeline/2005/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2006](https://www.computerhistory.org/timeline/2006/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2007](https://www.computerhistory.org/timeline/2007/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2009](https://www.computerhistory.org/timeline/2009/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2010](https://www.computerhistory.org/timeline/2010/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2011](https://www.computerhistory.org/timeline/2011/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2012](https://www.computerhistory.org/timeline/2012/) • 未確認
+- Computer History Museum • [Timeline of Computer History • 2013](https://www.computerhistory.org/timeline/2013/) • 未確認
+- 情報処理学会 • [日本語ワードプロセッサ](https://museum.ipsj.or.jp/computer/word/index.html) • 未確認
+- シャープ • [液晶電卓開発物語とその進化](https://www.sharp.co.jp/calc/story/) • 未確認
+- ブラザーミュージアム • [ヒストリーゾーン 25](https://museum.global.brother/guide/zone/2/25?lang=ja) • 未確認
+- ブラザーミュージアム • [ヒストリーゾーン 34](https://museum.global.brother/guide/zone/2/34?lang=ja) • 未確認
+- 川崎重工 • [History of Robot Division](https://global.kawasaki.com/en/corp/profile/division/robot/history.html) • 未確認
+- FANUC • [Integrated Report 2025 p.5](https://www.fanuc.co.jp/en/ir/annualreport/pdf/integratedreport2025_e.pdf#page=5) • 2025
+- 3M • [A Century of Innovation p.66](https://multimedia.3m.com/mws/media/171240O/3m-century-of-innovation-book.pdf#page=66) • 2002
+- 全国珠算教育連盟 • [そろばんの歴史](https://www.soroban.or.jp/museum/history/) • 未確認
+- OpenAI • [Introducing ChatGPT](https://openai.com/index/chatgpt/) • 2022
+- OpenAI • [ChatGPT agent release notes](https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes) • 2025
+- Universal Robots • [History of the Cobots](https://www.universal-robots.com/news-and-media/news-center/the-history-behind-collaborative-robots-cobots/) • 未確認
+- IPA • [国内企業のDX動向・AI活用動向のポイント](https://www.ipa.go.jp/pressrelease/2026/press20260716.html) • 2026
+- ILO • [The impact of GenAI on jobs, productivity and work organization](https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical) • 2026
+- Christensen Institute • [Disruptive Innovation Theory](https://www.christenseninstitute.org/theory/disruptive-innovation/) • 未確認
